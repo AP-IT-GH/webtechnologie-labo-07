@@ -16,7 +16,7 @@ Bouw het gegeven ontwerp na met behulp van een CSS Grid.
   * main: `#7da9d5`
   * aside: `#007fff`
   * footer: `#588ec3`
-* selecteer de parent van de voorgaande elementen met een type-selector en pas het grid toe. Let daarbij dat de aside 1/5 van de schermbreedte inneemt.
+* selecteer de parent van de voorgaande elementen met een type-selector en pas het grid toe. Let daarbij dat de aside 1/4 van de schermbreedte inneemt.
 
 ### Extra:
 
